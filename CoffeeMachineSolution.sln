@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeMachineApi", "CoffeeMachineApi\CoffeeMachineApi.csproj", "{CC59E0B8-49B6-43C8-AD2B-388798AEF9A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeMachineApi.Tests", "CoffeeMachineApi.Tests\CoffeeMachineApi.Tests.csproj", "{855EADE6-57F1-41C9-9F37-D8FA72C8A464}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC59E0B8-49B6-43C8-AD2B-388798AEF9A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC59E0B8-49B6-43C8-AD2B-388798AEF9A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC59E0B8-49B6-43C8-AD2B-388798AEF9A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC59E0B8-49B6-43C8-AD2B-388798AEF9A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{855EADE6-57F1-41C9-9F37-D8FA72C8A464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{855EADE6-57F1-41C9-9F37-D8FA72C8A464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{855EADE6-57F1-41C9-9F37-D8FA72C8A464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{855EADE6-57F1-41C9-9F37-D8FA72C8A464}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C44B6C0-D88E-4328-95CC-EFBE0C79B7A9}
+	EndGlobalSection
+EndGlobal
