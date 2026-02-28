@@ -15,9 +15,9 @@ namespace CoffeeMachineApi.Controllers
         }
 
         [HttpGet("brew-coffee")]
-        public IActionResult BrewCoffee()
+        public async Task<IActionResult> BrewCoffee()
         {
-            var result = _coffeeService.BrewCoffee();
+            var result = await _coffeeService.BrewCoffeeAsync();
 
             if (result.Response == null)
                 return StatusCode(result.StatusCode);

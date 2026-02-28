@@ -2,6 +2,6 @@
 {
     public interface ICoffeeService
     {
-        (int StatusCode, object? Response) BrewCoffee();
+        Task<(int StatusCode, object? Response)> BrewCoffeeAsync();
     }
 }

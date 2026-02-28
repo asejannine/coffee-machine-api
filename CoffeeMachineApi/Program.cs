@@ -4,6 +4,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddSingleton<IDateTimeProvider, SystemDateTimeProvider>();
 builder.Services.AddSingleton<ICoffeeService, CoffeeService>();
+builder.Services.AddHttpClient<IWeatherService, OpenWeatherService>();
 builder.Services.AddControllers();
 
 builder.Services.AddEndpointsApiExplorer();
